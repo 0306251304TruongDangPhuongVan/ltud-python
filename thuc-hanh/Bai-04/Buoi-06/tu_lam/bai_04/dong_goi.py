@@ -9,7 +9,7 @@ def tinh_dong_goi(so_banh, suc_chua=SUC_CHUA_MAC_DINH):
     cho_trong = so_hop * suc_chua - so_banh
     return so_hop, cho_trong
 
-if name == "main":
+if __name__ == "__main__":
     hop, trong = tinh_dong_goi(14)
     print(hop)
     print(trong)
