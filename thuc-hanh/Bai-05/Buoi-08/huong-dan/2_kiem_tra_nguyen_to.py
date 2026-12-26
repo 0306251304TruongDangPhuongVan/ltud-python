@@ -1,11 +1,12 @@
+import math
+
+def la_so_nguyen_to(n):
+    if n < 2:
+        return False
+    for i in range(2, math.isqrt(n) + 1):
+        if n % i == 0:
+            return False
+    return True
+
 n = int(input())
-x = int(input())
-lon_nhat = nho_nhat = x
-for i in range(n - 1):
-    x = int(input())
-    if x > lon_nhat:
-        lon_nhat = x
-    if x < nho_nhat:
-        nho_nhat = x
-print(lon_nhat)
-print(nho_nhat)
+print(la_so_nguyen_to(n))
